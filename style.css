@@ -1158,6 +1158,11 @@ svg {
         font-size: 1.95rem;
     }
 
+    .cta-btn-wrapper .btn-large {
+        font-size: 0.875rem;
+        padding: 14px 24px;
+    }
+
     .hero-phone-card,
     .phone-mockup-frame {
         max-width: 260px;
