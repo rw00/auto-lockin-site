@@ -489,11 +489,20 @@ svg {
     flex-direction: column;
 }
 
+.screenshot-showcase-lockscreen {
+    background: #0c0f18;
+}
+
 .showcase-img {
     width: 100%;
     height: 230px;
     object-fit: cover;
     display: block;
+}
+
+.showcase-img-contain {
+    object-fit: contain;
+    object-position: center center;
 }
 
 .showcase-img-center {
